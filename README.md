@@ -2,7 +2,7 @@
 
 #### Why Renet?
 
-`[Renet](https://github.com/lucaspoffo/renet) is a network library for Server/Client games written in rust. It is focused on fast-paced games such as FPS, and competitive games.`
+[Renet](https://github.com/lucaspoffo/renet) is a network library for Server/Client games written in rust. It is focused on fast-paced games such as FPS, and competitive games.
 
 #### Usage
 
